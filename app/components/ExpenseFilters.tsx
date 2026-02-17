@@ -54,7 +54,7 @@ export function ExpenseFilters({ filters, onFiltersChange, expenses }: ExpenseFi
           <select
             id="filter-sort"
             value={filters.sort}
-            onChange={(e) => onFiltersChange({ ...filters, sort: e.target.value })}
+            onChange={(e) => onFiltersChange({ ...filters, sort: e.target.value as SortOption })}
             className="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
           >
             <option value="date_desc">Newest First</option>
